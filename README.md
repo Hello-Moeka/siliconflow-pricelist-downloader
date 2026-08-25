@@ -87,6 +87,6 @@
 - 不会抓取页面 JSON 数据中的额外元信息（如 `contextLen` / `tags` / `rateLimit`）
 - 需手动触发，不会自动轮询价格更新
 
-## License
+## 许可证
 
-MIT
+本项目基于 [GPL-3.0](LICENSE) 协议开源。
