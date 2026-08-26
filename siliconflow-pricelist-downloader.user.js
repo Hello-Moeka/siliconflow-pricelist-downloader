@@ -9,7 +9,7 @@
 // @match        https://www.siliconflow.cn/pricing
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=siliconflow.cn
 // @grant        none
-// @license      MIT
+// @license      AGPL-3.0
 // ==/UserScript==
 
 (function () {
